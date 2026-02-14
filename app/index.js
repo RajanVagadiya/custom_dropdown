@@ -6,7 +6,6 @@ export default function Index() {
       data={["India", "USA", "UK"]}
       placeholder="Select Country"
       height={250}
-      mode="modal"
       onSelect={(value) => console.log(value)}
     />
   );
