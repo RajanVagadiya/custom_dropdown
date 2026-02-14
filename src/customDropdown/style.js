@@ -8,7 +8,9 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderRadius: 10,
     paddingHorizontal: 14,
-    justifyContent: "center",
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
   },
 
   overlay: {
@@ -46,6 +48,10 @@ const styles = StyleSheet.create({
   item: {
     paddingHorizontal: 14,
     paddingVertical: 12,
+  },
+
+  icon: {
+    marginLeft: 8,
   },
 });
 

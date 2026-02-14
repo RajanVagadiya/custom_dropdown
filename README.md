@@ -25,6 +25,45 @@ In the output, you'll find options to open the app in a
 
 You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
+## Custom Components
+
+### CustomDropdown
+
+A flexible and customizable dropdown component for React Native.
+
+#### Props
+
+| Prop | Type | Default | Description |
+|---|---|---|---|
+|`data`| `Array<string>` | `[]` | List of items to display in the dropdown. |
+|`placeholder`| `string` | `"Select item"` | Placeholder text when no item is selected. |
+|`height`| `number` | `200` | Height of the dropdown list. |
+|`onSelect`| `(item: string) => void` | `undefined` | Callback function triggered when an item is selected. |
+|`value`| `string` | `undefined` | Controlled value of the dropdown. |
+|`search`| `boolean` | `true` | Whether to show the search bar. |
+|`containerBackground`| `string` | `"#FFFFFF"` | Background color of the dropdown container. |
+|`selectedItemBackground`| `string` | `"#F2F4F7"` | Background color of the selected item. |
+|`borderColor`| `string` | `"#D0D5DD"` | Border color of the dropdown. |
+|`textColor`| `string` | `"#344054"` | Color of the text. |
+|`selectedTextColor`| `string` | `"#101828"` | Color of the selected item text. |
+|`fontSize`| `number` | `14` | Font size of the text. |
+
+#### Usage Example
+
+```javascript
+import CustomDropdown from "./src/customDropdown";
+
+// ...
+
+<CustomDropdown
+  data={["Option 1", "Option 2", "Option 3"]}
+  placeholder="Select an option"
+  height={300}
+  onSelect={(value) => console.log(value)}
+  search={true}
+/>
+```
+
 ## Get a fresh project
 
 When you're ready, run:
